@@ -1,0 +1,40 @@
+{
+  "name": "google-ads-transparency-mcp",
+  "version": "1.0.0",
+  "description": "Google Ads Transparency Intelligence MCP Server for Claude & Cursor. Spy on competitor Google Search, Display, and YouTube ads.",
+  "type": "module",
+  "bin": {
+    "google-ads-transparency-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "cursor",
+    "google-ads",
+    "ad-transparency",
+    "competitor-spy",
+    "search-ads",
+    "marketing-intelligence",
+    "smithery",
+    "glama"
+  ],
+  "author": "Abdul-Basit-Zahid",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.7.3"
+  }
+}
