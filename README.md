@@ -3,6 +3,7 @@
 [![smithery badge](https://smithery.ai/badge/google-ads-transparency-mcp)](https://smithery.ai/server/google-ads-transparency-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![MCP](https://img.shields.io/badge/MCP-1.6.0-green.svg)](https://modelcontextprotocol.io/)
+[![Live Visitors](https://komarev.com/ghpvc/?username=Abdul-Basit-Zahid-google-ads-transparency-mcp&label=Live+Visitors&color=0e75b6&style=flat)](https://github.com/Abdul-Basit-Zahid/google-ads-transparency-mcp)
 
 Google Ads Transparency Intelligence MCP Server for Claude & Cursor. Spy on competitor Google Search, Display, and YouTube ads. Built for **Claude Desktop**, **Cursor IDE**, **Windsurf**, and **Cline**.
 
