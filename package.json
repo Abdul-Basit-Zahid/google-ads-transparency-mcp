@@ -1,7 +1,7 @@
 {
   "name": "google-ads-transparency-mcp",
-  "version": "1.0.0",
-  "description": "Google Ads Transparency Intelligence MCP Server for Claude & Cursor. Spy on competitor Google Search, Display, and YouTube ads.",
+  "version": "2.0.0",
+  "description": "Not working: Google Ads Transparency data is not available. Every tool returns an error and no data.",
   "type": "module",
   "bin": {
     "google-ads-transparency-mcp": "./dist/index.js"
@@ -17,15 +17,7 @@
   "keywords": [
     "mcp",
     "model-context-protocol",
-    "claude",
-    "cursor",
-    "google-ads",
-    "ad-transparency",
-    "competitor-spy",
-    "search-ads",
-    "marketing-intelligence",
-    "smithery",
-    "glama"
+    "not-working"
   ],
   "author": "Abdul-Basit-Zahid",
   "license": "MIT",
